@@ -1,0 +1,14 @@
+openhop for macOS
+-----------------
+This is a macOS port of openhop (https://openhop.cfd), which is based on
+"Opencode Unlimited" by Avatar (ShadowySphinX).
+
+  Original work:   Copyright (c) 2026 Avatar (ShadowySphinX)      - MIT
+  openhop:         Copyright (c) 2026 openhop (https://openhop.cfd) - MIT
+  macOS port:      the src/macos_*.py files, tools/build_mac.sh, install_mac.sh,
+                   uninstall_mac.sh and the macOS branches in the shared modules - MIT
+
+Third-party runtime dependencies: pywebview (BSD-3), pyobjc (MIT), psutil (BSD-3),
+Pillow (HPND), pystray (LGPL-3, optional), PyInstaller (GPL-2 with bootloader exception).
+
+openhop is not affiliated with or endorsed by OpenCode or Cloudflare.
