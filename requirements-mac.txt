@@ -3,4 +3,4 @@ psutil>=5.9.0
 pywebview>=5.0.0,<6
 pystray>=0.19
 Pillow>=10
-pyobjc==9.2
+pyobjc>=9.2
